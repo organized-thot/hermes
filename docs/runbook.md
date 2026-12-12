@@ -11,6 +11,14 @@ Append one entry per stage. Use UTC dates and sanitized outcomes. Distinguish un
 - **Recovery** — Restore individual reviewed workspace files from a known good revision once committed. Keep live state untouched.
 - **Next** — Confirm the target VPS and account before Stage 1.
 
+## 2026-12-12 · Operations workflow
+
+- **Changed** — Added ops delegation, worktree and commit rules, scoped records and VS Code checks.
+- **Passed** — Parsed agent TOML and task JSON, checked documentation links, ran worktree and staged-path tasks, and verified private paths stay ignored.
+- **Skipped** — Live agent discovery and VPS changes. The edited setup prompt remains outside the baseline commit.
+- **Recovery** — Use the lead checklist in AGENTS.md if ops is unavailable.
+- **Next** — Resolve the incomplete prompt before setup. Verify ops with a read-only review in a fresh trusted session.
+
 ## Recovery checks
 
 - If VS Code connects to the wrong workspace, close the remote window and reopen the approved checkout. Verify the Git root before editing.

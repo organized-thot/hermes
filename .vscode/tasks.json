@@ -2,6 +2,20 @@
   "version": "2.0.0",
   "tasks": [
     {
+      "label": "List Git worktrees",
+      "type": "process",
+      "command": "git",
+      "args": ["worktree", "list"],
+      "problemMatcher": []
+    },
+    {
+      "label": "List staged paths",
+      "type": "process",
+      "command": "git",
+      "args": ["diff", "--staged", "--name-only"],
+      "problemMatcher": []
+    },
+    {
       "label": "Check Git root",
       "type": "process",
       "command": "git",

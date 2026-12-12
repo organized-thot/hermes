@@ -16,3 +16,15 @@
 !/.vscode/extensions.json
 !/.vscode/tasks.json
 !/.gitignore
+!/.codex/
+/.codex/*
+!/.codex/agents/
+/.codex/agents/*
+!/.codex/agents/ops.toml
+!/docs/conventions.md
+!/docs/decisions/
+/docs/decisions/*
+!/docs/decisions/*.md
+!/docs/changes/
+/docs/changes/*
+!/docs/changes/*.md
