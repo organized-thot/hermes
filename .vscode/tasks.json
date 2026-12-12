@@ -1,0 +1,20 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Check Git root",
+      "type": "process",
+      "command": "git",
+      "args": ["rev-parse", "--show-toplevel"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": []
+    },
+    {
+      "label": "Check Hermes executable availability",
+      "type": "process",
+      "command": "/bin/sh",
+      "args": ["-c", "command -v hermes >/dev/null || { echo 'Hermes unavailable on PATH'; exit 1; }; echo 'Hermes found on PATH'"],
+      "problemMatcher": []
+    }
+  ]
+}
