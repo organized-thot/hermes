@@ -4,7 +4,7 @@
 
 See [workspace conventions](docs/conventions.md), [decisions](docs/decisions/) and [workspace changes](docs/changes/workspace.md). For a maintenance review, ask Codex to use the ops agent to audit records read-only.
 
-**Next** — Resolve the incomplete, untracked `prompts/vps-setup.md` draft before requesting VPS setup.
+**Next** — Confirm whether this checkout (`hermes_ops`) is the intended VPS workspace before requesting [Stage 1](prompts/vps-setup.md). The prompt specifies `~/hermes-ops`.
 
 Use the [runbook](docs/runbook.md) for verified results, recovery and handoffs. Keep this summary current after each stage. See [standing rules](AGENTS.md) before making changes.
 

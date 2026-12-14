@@ -19,6 +19,14 @@ Append one entry per stage. Use UTC dates and sanitized outcomes. Distinguish un
 - **Recovery** — Use the lead checklist in AGENTS.md if ops is unavailable.
 - **Next** — Resolve the incomplete prompt before setup. Verify ops with a read-only review in a fresh trusted session.
 
+## 2026-12-14 · Setup prompt review
+
+- **Changed** — Organized the one-time prompt into five stages with shared approval rules.
+- **Passed** — Checked that the original instructions remain present. Screened the prompt and prior commit patches for common credential patterns.
+- **Skipped** — No setup stages executed.
+- **Recovery** — If the workspace names differ, confirm the existing checkout before creating another directory.
+- **Next** — Confirm the target and workspace path before Stage 1.
+
 ## Recovery checks
 
 - If VS Code connects to the wrong workspace, close the remote window and reopen the approved checkout. Verify the Git root before editing.
