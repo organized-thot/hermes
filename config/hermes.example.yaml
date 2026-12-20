@@ -1,0 +1,5 @@
+# Illustrative Hermes Agent settings only. Verify against the installed release.
+# Keep provider credentials and live settings outside this repository.
+model:
+  provider: "example-provider"
+  default: "example-model"
