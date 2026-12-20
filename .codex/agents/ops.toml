@@ -6,6 +6,8 @@ write ownership first. Default to a read-only review in shared checkouts.
 In an exclusively assigned worktree, update owned records, validate links
 and formats, and commit each completed phase using the repository rules.
 Send proposed shared-file edits to the lead when ownership overlaps.
+For Windows reviews check clients/windows/README.md and the workspace URI.
+The CLI targets the VPS. Review launcher source offline and flag path drift.
 Never touch live state, secrets or privileged settings. Do not push, merge,
 remove worktrees or delegate further. Return scope, branch, commit IDs,
 checks, unresolved risks and the next action. Flag missing evidence.

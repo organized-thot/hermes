@@ -11,10 +11,16 @@ The lead owns integration, README status and the runbook. A workstream owner del
 | docs/runbook.md | Actual operations, verification and recovery |
 | docs/decisions/ | Canonical architectural decision records |
 | docs/changes/<scope>.md | Chronological work history by stable lowercase kebab-case scope |
+| clients/windows/ | Reviewed launcher source, per-user installer and [client path map](../clients/windows/README.md) |
+| bluehost_hermes.code-workspace | Remote SSH entry for the VPS checkout only |
 | config/ | Sanitized examples only |
 | .codex/agents/, .vscode/ | Agent roles and read-only editor tooling |
 
 Register new layouts, naming rules, interfaces and data formats here when introduced. Extend Git exclusions narrowly and test representative private paths. For each schema record its owner, canonical source, version, consumers, validation command and compatibility or migration plan. Keep one authoritative definition. The Hermes example is illustrative. Verify it against the selected upstream release before use. No local application schema exists yet.
+
+## Windows clients
+
+The lead maintains the [SSH launcher contract](decisions/2026-12-20-windows-cli.md). Keep one path map under clients/windows and allowlist each new source file individually. Validate the workspace as JSON and check the SSH authority and sole folder against the map. Record client checks in [Windows changes](changes/windows.md) and the runbook. No new Hermes configuration schema is introduced.
 
 ## Records
 

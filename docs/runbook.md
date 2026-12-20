@@ -42,3 +42,13 @@ Append one entry per stage. Use UTC dates and sanitized outcomes. Distinguish un
 - **Failed or skipped** — Reason and impact
 - **Recovery** — Verified steps or proposed rollback, clearly labeled
 - **Next** — One concrete action and any approval needed
+
+## Windows clients
+
+### 2026-12-20 UTC
+
+- **Changed** - Committed the existing workspace, merged public main, then scoped Remote SSH to the verified VPS checkout. Installed the [Windows launcher](../clients/windows/README.md) and documented Desktop paths.
+- **Passed** - Verified the SSH account, checkout and remote executable. The user PATH resolves the launcher before WindowsApps. Interactive-terminal version output and piped help reached Hermes Agent 1.0.4. Confirmed Desktop package 2026.8340.2061.0 and shortcut presence.
+- **Skipped** - No model request, Desktop relaunch, service changes or VPS setup. The VPS branch had 14 additional commits relative to the fetched GitHub baseline. They remain on the VPS.
+- **Recovery** - Follow [CLI rollback](../clients/windows/README.md#recovery). Reopen the operations folder directly if the workspace fails.
+- **Next** - Review VPS history privately before reconciliation. Keep operational details out of public history.

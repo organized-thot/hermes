@@ -6,6 +6,12 @@
 - Never read, print, copy, stage or commit secrets. Avoid credential files, environment dumps, raw logs and live configuration. Keep live Hermes files in `~/.hermes/`, outside the checkout. Never link them into the repo. Ask the operator to enter credentials privately.
 - Record only sanitized examples, instructions and outcomes. After every stage, including blocked or failed attempts, update `docs/runbook.md` with what changed, what passed, failures or skipped checks, recovery and what’s next. Refresh the README status and next step.
 
+## Windows and VPS boundaries
+
+- Use the [client path map](clients/windows/README.md) before running Hermes. On Windows, resolve the command first. The launcher executes on the VPS, including file edits and administrative subcommands. Use only version or help for routine checks.
+- Open only the ops checkout through Remote SSH. Treat Windows and VPS Git histories as independent until compared. Never publish VPS-only commits as a side effect of a Windows handoff.
+- Track launcher source and sanitized paths only. Keep Windows app data, SSH files, binaries and logs outside Git. Record client and backend versions separately. Preserve the Desktop tunnel and existing gateway when testing the CLI.
+
 ## Task ownership and completion
 
 - Read [workspace conventions](docs/conventions.md) and applicable decisions before editing. Check Git status and staged names. Preserve unrelated work and stop on suspected secrets without opening them.

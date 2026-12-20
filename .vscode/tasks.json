@@ -27,7 +27,7 @@
       "label": "Check Hermes executable availability",
       "type": "process",
       "command": "/bin/sh",
-      "args": ["-c", "command -v hermes >/dev/null || { echo 'Hermes unavailable on PATH'; exit 1; }; echo 'Hermes found on PATH'"],
+      "args": ["-c", "test -x \"$HOME/.local/bin/hermes\" && \"$HOME/.local/bin/hermes\" --version"],
       "problemMatcher": []
     }
   ]

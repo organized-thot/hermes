@@ -1,11 +1,6 @@
 {
-	"folders": [
-		{
-			"uri": "vscode-remote://ssh-remote+hermes_ts/home/hermes"
-		},
-		{
-			"uri": "vscode-remote://ssh-remote+hermes_ts/home/hermes/hermes-ops"
-		}
-	],
-	"remoteAuthority": "ssh-remote+hermes_ts"
+  "folders": [
+    { "uri": "vscode-remote://ssh-remote+hermes_ts/home/hermes/hermes-ops" }
+  ],
+  "remoteAuthority": "ssh-remote+hermes_ts"
 }

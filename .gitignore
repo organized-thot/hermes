@@ -28,3 +28,11 @@
 !/docs/changes/
 /docs/changes/*
 !/docs/changes/*.md
+!/bluehost_hermes.code-workspace
+!/clients/
+/clients/*
+!/clients/windows/
+/clients/windows/*
+!/clients/windows/HermesRemote.cs
+!/clients/windows/install.ps1
+!/clients/windows/README.md
